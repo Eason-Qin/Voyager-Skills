@@ -1,0 +1,4 @@
+interface:
+  display_name: "同步旅行攻略到备忘录与地图"
+  short_description: "将旅行 Markdown 整理进 Apple 备忘录和 Google Maps 收藏夹"
+  default_prompt: "使用 $sync-trip-markdown-to-notes-maps，把已整理好的旅行 Markdown 汇总成简洁的 Apple 备忘录，并同步到指定的 Google Maps 收藏夹。"

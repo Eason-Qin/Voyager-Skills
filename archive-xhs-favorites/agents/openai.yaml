@@ -1,0 +1,4 @@
+interface:
+  display_name: "Archive XHS Favorites"
+  short_description: "增量归档小红书收藏，含视频转录与 Markdown 整理"
+  default_prompt: "Use $archive-xhs-favorites to archive new Xiaohongshu favorites into topic-organized Markdown notes."
